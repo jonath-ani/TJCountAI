@@ -1,12 +1,19 @@
 # TJCountAI Android
-A WebView Android wrapper for the hosted TJCountAI Shiny application.
 
-## Build with GitHub Actions
-1. Upload the contents of this folder to the root of the `TJCountAI` repository, including the hidden `.github` folder.
-2. Commit the files to `main`.
-3. Open the repository's **Actions** tab.
-4. Select **Build TJCountAI APK**. It also runs automatically after a push to `main`.
-5. Open the completed workflow run and download the `TJCountAI-APK` artifact.
-6. Extract the ZIP to get `app-debug.apk`.
+A lightweight Android WebView wrapper for the hosted TJCountAI app.
 
-The app loads the hosted app; AI inference runs online on Posit Connect Cloud. Internet access is required.
+## Hosted app
+https://01a27409-70a7-a061-8be0-af204ab939c0.share.connect.posit.cloud
+
+## Build APK
+Push this project to the `main` branch. GitHub Actions builds a debug APK and
+uploads it as the `TJCountAI-APK` artifact.
+
+## Features
+- Opens the public TJCountAI web app.
+- JavaScript and DOM storage enabled for the Shiny application.
+- Supports image file selection from Android through the WebView file chooser.
+- Includes TJCountAI launcher icon resources.
+
+## Notes
+The app requires an internet connection. AI detection runs on the hosted service.
