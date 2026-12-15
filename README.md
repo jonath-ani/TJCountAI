@@ -12,7 +12,7 @@ uploads it as the `TJCountAI-APK` artifact.
 ## Features
 - Opens the public TJCountAI web app.
 - JavaScript and DOM storage enabled for the Shiny application.
-- Supports image file selection from Android through the WebView file chooser.
+- Supports image file selection from Android through the WebView file chooser, including camera capture saved through AndroidX FileProvider.
 - Includes TJCountAI launcher icon resources.
 
 ## Notes
